@@ -11,6 +11,9 @@ This repository is basically the engineering archive of the project. I am keepin
 ---
 <img width="473" height="262" alt="{92F0DCBE-EBDB-43B9-84CD-48984A7D7742}" src="https://github.com/user-attachments/assets/aa0be2a6-95da-4622-baed-e16e2a6fa15b" />
 
+<img width="748" height="530" alt="{891F1780-6009-4F39-9C89-F945BF8DEFF8}" src="https://github.com/user-attachments/assets/c6eff047-6964-43c8-a27c-557cd766680a" />
+
+
 ## Bill of Materials
 
 The following table lists the major materials, components, tools, safety equipment, and consumables used for the project.
