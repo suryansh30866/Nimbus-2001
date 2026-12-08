@@ -1,0 +1,79 @@
+** Drc report for Rocket_Telemetry_Logger.kicad_pcb **
+** Created on 2026-12-08T00:40:52 **
+** Report includes: Errors, Warnings **
+
+** Found 16 DRC violations **
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(151.8500 mm, 116.2000 mm): Track [/I2C_SCL] on F.Cu, length 0.2121 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(186.5000 mm, 116.7500 mm): Track [/GND] on F.Cu, length 0.6500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(186.5000 mm, 113.8500 mm): Track [/GND] on F.Cu, length 0.6500 mm
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [/GND] on F.Cu, priority 0
+    @(151.8000 mm, 118.5000 mm): Pad 9 [/GND] of U3 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [/GND] on F.Cu, priority 0
+    @(152.6000 mm, 118.5000 mm): Pad 11 [/GND] of U3 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [/GND] on F.Cu, priority 0
+    @(181.7550 mm, 151.2500 mm): Pad A1 [/GND] of J11 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [/GND] on F.Cu, priority 0
+    @(181.7550 mm, 144.7500 mm): Pad A12 [/GND] of J11 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [/GND] on F.Cu, priority 0
+    @(181.7550 mm, 144.7500 mm): Pad B1 [/GND] of J11 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [/GND] on F.Cu, priority 0
+    @(181.7550 mm, 151.2500 mm): Pad B12 [/GND] of J11 on F.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(171.2500 mm, 114.7500 mm): Via [/+3V3] on F.Cu - B.Cu
+    @(171.2000 mm, 114.7500 mm): Via [/+3V3] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(181.4500 mm, 151.7000 mm): Via [/GND] on F.Cu - B.Cu
+    @(181.4000 mm, 151.7000 mm): Via [/GND] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(181.4500 mm, 144.3000 mm): Via [/GND] on F.Cu - B.Cu
+    @(181.4000 mm, 144.3000 mm): Via [/GND] on F.Cu - B.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(151.8594 mm, 113.1100 mm): Segment of C18 on F.Silkscreen
+    @(152.0000 mm, 113.7500 mm): Reference field of U3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(126.5000 mm, 133.3700 mm): Reference field of C10
+    @(124.4400 mm, 132.7100 mm): Segment of Y1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(129.3700 mm, 138.2000 mm): Reference field of C7
+    @(128.6000 mm, 138.9750 mm): Pad 1 [/+3V3] of C8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(129.3700 mm, 138.2000 mm): Reference field of C7
+    @(128.6000 mm, 137.4250 mm): Pad 2 [/GND] of C8 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

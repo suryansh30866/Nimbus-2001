@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "RTL")(type "KiCad")(uri "${KIPRJMOD}/Rocket_Telemetry_Logger.kicad_sym")(options "")(descr "Rocket Telemetry Logger project symbols"))
+)
