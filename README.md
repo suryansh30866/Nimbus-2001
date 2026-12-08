@@ -1,10 +1,12 @@
 # Nimbus-2001
 
-Nimbus-2001 is an experimental rocket project I have been working on to learn and build across different parts of rocketry from CAD and structural design to simulations, ground testing, telemetry and software.
+Nimbus-2001 is an experimental defence project I have been working on to learn and build across different parts of rocketry from CAD and structural design to simulations, ground testing, telemetry and software.
 
 <img width="3780" height="1890" alt="image" src="https://github.com/user-attachments/assets/4b2aebe7-c05c-4f55-b63f-71bc9344557f" />
 
-This repository is basically the engineering archive of the project. I am keeping the designs, simulations, reports, test data and software together so that the development of the rocket can be followed from the early designs to testing.
+this repository is basically the engineering archive of the project. i've added the designs, simulations, reports, test data and software i've worked on, covering around 4-5 different designs. however, i haven't uploaded the final successful design or its nozzle files because of serious safety and security concerns. if someone follows all the files step by step, they could potentially use the information to develop and launch a supersonic missile from their own premises, which is a major concern.
+
+there's also another reason. i've developed a different type of nozzle for the solid motor, which i'm still working on, and i plan to apply for a patent for it. that's why i've kept those particular files private. the repository is intended for learning and documentation, not to expose sensitive engineering details.
 
 > This is an experimental/student engineering project. Files in this repository may change as the design is tested and improved.
 
